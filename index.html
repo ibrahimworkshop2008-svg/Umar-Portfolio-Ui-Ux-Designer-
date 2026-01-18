@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Umar (Graphic Designer UI/UX)</title>
+    <link rel="stylesheet" href="app.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <link rel="stylesheet" href="utility.css" />
+    <link rel="stylesheet" href="animation.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="moveto-top"><i class="fa-solid fa-arrow-up"></i>Top</div>
+
+    <div class="form-container">
+      <h1>Submit Your Review</h1>
+      <form id="reviewForm">
+        <div class="form-group">
+          <label for="imgUrl">Image URL</label>
+          <input
+            type="url"
+            autocomplete="off"
+            id="imgUrl"
+            name="imgUrl"
+            placeholder="Enter image URL"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="imgUrl">Your Passion</label>
+          <input
+            type="text"
+            autocomplete="off"
+            id="text"
+            name="text"
+            placeholder="Enter your Passion"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input
+            type="text"
+            autocomplete="off"
+            id="name"
+            name="name"
+            placeholder="Enter full name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="skillType">Give Stars</label>
+          <select name="star" id="star" required>
+            <option value="" disabled selected>Please Choose The Option</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="skillType">Skill Type Which you Take</label>
+          <input
+            type="text"
+            autocomplete="off"
+            id="skillType"
+            name="skillType"
+            placeholder="E.g. Web Development"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="description">Description about Service</label>
+          <textarea
+            id="description"
+            autocomplete="off"
+            name="description"
+            placeholder="Write description..."
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">Submit Review</button>
+        <button class="close">Close</button>
+      </form>
+    </div>
+    <!-- header section start  -->
+    <nav>
+      <div class="logo">
+        <img src="Assets/umar.jpg.png" alt="Logo" />
+      </div>
+
+      <div class="nav-links">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#project">Project</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <button class="call-btn top-btn">
+        <i class="fa-solid fa-phone"></i>
+        <span> Let's Talk </span>
+      </button>
+
+      <div class="hamcover">
+        <div class="hamburger" id="hamburger">
+          <div class="bar1"></div>
+          <div class="bar2"></div>
+          <div class="bar3"></div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu" id="mobile-menu">
+        <div class="cover-mobileMenu">
+          <ul class="mt-2">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#project">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <button class="call-btn mt">
+            <i class="fa-solid fa-phone"></i>
+            <span> Let's Talk </span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- hero section start  -->
+
+    <div id="main">
+
+    <section class="hero-sec" id="home">
+      <div class="hero-content">
+        <h5>Hi, I'm <span>Muhammad Umar</span></h5>
+        <h1>
+          Transforming Ideas into <br />
+          Engaging, User-Centric <br />
+          <span>Designs</span>
+        </h1>
+        <div class="hero-btns">
+          <div class="exper-btn sameBeef">
+            <h2>3</h2>
+            <p>
+              Years <br />
+              Experience
+            </p>
+          </div>
+          <div class="client-btn flex-col sameBeef">
+            <div class="start-icons MB-2">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>500 Client Views</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="Assets/umarbhaipic.png" alt="Hero Image" />
+      </div>
+    </section>
+
+    <!-- about section start  -->
+
+    <section class="about-sec" id="about">
+      <div class="about-left">
+        <h4>About Me</h4>
+        <h1>
+          trusted with a variety of <br />
+          more <span>experiences</span>
+        </h1>
+        <h5>Record</h5>
+        <p>
+          With more than 3 years of experience focused on design, I have a lot
+          of expertise and have been trusted by more than 30 companies
+        </p>
+      </div>
+      <div class="about-right">
+        <div class="group">
+          <div class="ratings">
+            <div class="coverCount">
+              <span data-target="3">0&nbsp; </span>
+              <h6>Year</h6>
+            </div>
+            <div class="line"></div>
+            <h4>Experience</h4>
+          </div>
+          <div class="ratings">
+            <div class="coverCount">
+              <span data-target="30">0&nbsp; </span>
+              <h6>Brand</h6>
+            </div>
+            <div class="line" id="line"></div>
+            <h4>Cooperation with me</h4>
+          </div>
+        </div>
+        <div class="ratings">
+          <div class="coverCount">
+            <span data-target="1000">0&nbsp; </span>
+            <h6>Projects</h6>
+          </div>
+          <div class="line"></div>
+          <h4>Well Done</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- service section start now  -->
+
+    <!-- <section class="service" id="service">
+      <h4>Service</h4>
+      <h2>What can i do?</h2>
+      <p>From innovative designs to compelling content, each project reflects my commitment to delivering excellence and pushing boundaries. I invite you to explore my portfolio and dis cover how my skills</p>
+      <div class="getServices">
+        <div class="box">
+           <span>Graphic Design</span>
+           <p>Opening Scene: Inspiring background music, fast-cut.</p>
+        </div>
+
+      </div>
+    </section> -->
+
+    <section id="services">
+      <div class="services-header">
+        <span>Services</span>
+        <h2>What Can I Do?</h2>
+        <p>
+          From innovative designs to compelling content, each project reflects
+          my commitment to delivering excellence and pushing boundaries. I
+          invite you to explore my portfolio and dis cover how my skills
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon">🎨</div>
+          <h3>Graphic Design</h3>
+          <p>
+            Creative visuals, branding, and stunning designs that make your
+            brand stand out.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🧩</div>
+          <h3>UI/UX Design</h3>
+          <p>
+            Modern, user-friendly interfaces with smooth and meaningful user
+            experiences.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🎬</div>
+          <h3>Video Editing</h3>
+          <p>
+            Professional edits with engaging transitions, effects, and
+            storytelling.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">💻</div>
+          <h3>Web Development</h3>
+          <p>
+            Responsive, fast, and modern websites built with clean and scalable
+            code.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- project section start now  -->
+
+    <div class="project-sec" id="project">
+      <div class="project-cont">
+        <h4>recent projects</h4>
+        <h1>Great <span>Projects </span> Complete</h1>
+      </div>
+
+      <div class="project-boxes">
+        <div class="projectBox1">
+          <div class="projectBox1-img midPic1">
+            <button>
+              <div class="overlay"></div>
+              <i class="fa-solid fa-eye"></i>View more
+            </button>
+          </div>
+          <div class="projectBox1-link">
+            <i class="fa-regular fa-envelope"></i>
+            <a href="#">Case study</a>
+          </div>
+        </div>
+        <div class="projectBox1">
+          <div class="projectBox1-img midPic2">
+            <button>
+              <div class="overlay"></div>
+              <i class="fa-solid fa-eye"></i>
+              View more
+            </button>
+          </div>
+          <div class="projectBox1-link">
+            <i class="fa-regular fa-envelope"></i>
+            <a href="#">Case study</a>
+          </div>
+        </div>
+        <div class="projectBox1">
+          <div class="projectBox1-img midPic3">
+            <button>
+              <div class="overlay"></div>
+              <i class="fa-solid fa-eye"></i>View more
+            </button>
+          </div>
+          <div class="projectBox1-link">
+            <i class="fa-regular fa-envelope"></i>
+            <a href="#">Case study</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- features section start now  -->
+
+    <div class="feature-sec" id="feature">
+      <div class="feature-cont">
+        <h5>Feature</h5>
+        <h1>This <span>Why</span> you have to choose me</h1>
+      </div>
+
+      <div class="feature-boxes">
+        <div class="featureBox1">
+          <img src="Assets/icon.png" alt="" />
+          <h4>Communication</h4>
+          <p>Fluent and good communication makes work run smoothly</p>
+        </div>
+
+        <div class="featureBox1">
+          <img src="Assets/icon (1).png" alt="" />
+          <h4>Communication</h4>
+          <p>Fluent and good communication makes work run smoothly</p>
+        </div>
+
+        <div class="featureBox1">
+          <img src="Assets/icon (2).png" alt="" />
+          <h4>Communication</h4>
+          <p>Fluent and good communication makes work run smoothly</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="Carouselman">
+      <div class="main">
+        <div class="top-content">
+          <div class="topleft-cont">
+            <h5>Client says</h5>
+            <h1>THE OWNERS <span>TALK</span> ABOUT MY GREAT JOB</h1>
+          </div>
+          <div class="toprightcont">
+            <div class="btnDiv">
+              <button class="AppearForm">Your Reviews</button>
+            </div>
+            <div class="arrowCover">
+              <button class="arrow left">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button class="arrow right">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="stack">
+            <!-- <div class="cards">
+              <div class="userprofile">
+                <div class="wholeCover">
+                  <div class="imgcover">
+                    <img
+                      id="card-img"
+                      src="https://images.unsplash.com/photo-1765740509362-3aed021ef390?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    />
+                  </div>
+                  <div class="userInfo">
+                    <h1 id="card-name">Ibrahim</h1>
+                    <h5 class="userpassion">CEO, Of NextSkill</h5>
+                  </div>
+                </div>
+              </div>
+
+              <div class="starsIcons">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+
+              <div class="skill">
+                <h5>Take Service</h5>
+                <span id="card-skill">Web Development</span>
+              </div>
+
+              <h2>Experience</h2>
+
+              <p id="card-desc">
+                A graphic designer is a creative professional who uses visuals
+                to communicate ideas. They combine colors, images, text, and
+                layouts to create designs that attract attention and deliver a
+                clear message.
+              </p>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- contact section start now  -->
+
+    <div class="contact-sec" id="contact">
+      <h1><span>Interested</span> With Me? let's Contact Me For Great Work</h1>
+      <h6>I do the job with the best service</h6>
+      <button class="call-btn pclass"><span>Contact Us</span></button>
+    </div>
+
+    <!-- footer section start now  -->
+
+    <div class="footer-sec">
+      <div class="footer-cont">
+        <h4>Stay Connected</h4>
+        <p>Lahore,Punjab,Pakistan</p>
+        <h1>Umargraphics1<strong>@Gmail.Com</strong></h1>
+        <h6>+923156392861</h6>
+      </div>
+      <div class="icons-sec">
+        <div class="icon1"><i class="fa-brands fa-youtube"></i></div>
+        <div class="icon1"><i class="fa-brands fa-instagram"></i>'</div>
+        <div class="icon1"><i class="fa-brands fa-facebook"></i></div>
+        <div class="icon1"><i class="fa-brands fa-linkedin"></i></div>
+      </div>
+      <div class="footer-nav">
+        <h3>Muhammad Umar</h3>
+        <div class="link">
+          <a href="#">Home</a>
+          <a href="#">Portfolio</a>
+          <a href="#">Testimai</a>
+          <a href="#">Skills and Tolls</a>
+        </div>
+        <button class="call-btn"><span>Contact Us</span></button>
+      </div>
+
+      <h4 class="heading-end">
+        Muhammad Umar Portfolio 2025 | All right reserved
+      </h4>
+    </div>
+
+    </div>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="app.js"></script>
+  </body>
+</html>

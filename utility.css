@@ -1,0 +1,17 @@
+.mt {
+    margin-top: 25px;
+}
+
+.mt-2 {
+    margin-top: 25px;
+}
+
+.flex-col{
+    flex-direction: column;
+    align-items: flex-start;
+   
+}
+
+.MB-2 {
+    margin-bottom: 3px;
+}   

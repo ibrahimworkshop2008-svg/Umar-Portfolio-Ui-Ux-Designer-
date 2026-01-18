@@ -1,0 +1,42 @@
+.client-btn {
+   cursor: pointer;
+  animation: jump 3s infinite;
+}
+
+@keyframes jump {
+  0% {
+    transform: translateY(0);
+    animation-timing-function: ease-out; /* Up fast */
+  }
+
+  30% {
+    transform: translateY(-25px);
+    animation-timing-function: ease-in; /* Come down slow */
+  }
+
+  60% {
+    transform: translateY(0);
+    animation-timing-function: ease-out; /* Small bounce up */
+  }
+
+  80% {
+    transform: translateY(-10px);
+    animation-timing-function: ease-in; /* Slow down coming back */
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.hero-image {
+  animation: float 5s ease-in-out infinite;
+
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+ 
+  100% { transform: translateY(0); }
+}
